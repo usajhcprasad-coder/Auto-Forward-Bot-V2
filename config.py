@@ -1,9 +1,9 @@
 from os import environ 
 
 class Config:
-    API_ID = environ.get("API_ID", "577678")
-    API_HASH = environ.get("API_HASH", "d2c6e01uuiuiouioiuiou0fc6d7a1be")
-    BOT_TOKEN = environ.get("BOT_TOKEN", "70955...") 
+    API_ID = environ.get("API_ID", "33380425")
+    API_HASH = environ.get("API_HASH", "477bc3f0a353ba09e0888ca3e713fbb8")
+    BOT_TOKEN = environ.get("BOT_TOKEN", "") 9183394241:AAGc4Zx2uCUIvLP3ZDlXTIO7WD7ETwHbcm4
     BOT_SESSION = environ.get("BOT_SESSION", "bot") 
     DATABASE_URI = environ.get("DATABASE", "mongodb+srv://usajhcprasad_db_user:uPaS2Rn7ZSCkeqgU@cluster0.mongodb.net/?retryWrites=true&w=majority")
     DATABASE_NAME = environ.get("DATABASE_NAME", "forward-bot")
