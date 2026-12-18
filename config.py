@@ -5,7 +5,7 @@ class Config:
     API_HASH = environ.get("API_HASH", "477bc3f0a353ba09e0888ca3e713fbb8")
     BOT_TOKEN = environ.get("BOT_TOKEN", "9183394241:AAGc4Zx2uCUIvLP3ZDlXTIO7WD7ETwHbcm4")
     BOT_SESSION = environ.get("BOT_SESSION", "bot") 
-    DATABASE_URI = environ.get("DATABASE", "mongodb+srv://usajhcprasad_db_user:<usajhcprasad_db_user>@cluster0.yag0ec0.mongodb.net/")
+    DATABASE_URI = environ.get("DATABASE", "mongodb+srv://usajhcprasad_db_user:<uPaS2Rn7ZSCkeqgU>@cluster0.yag0ec0.mongodb.net/")
     DATABASE_NAME = environ.get("DATABASE_NAME", "forward-bot")
     BOT_OWNER_ID = [int(id) for id in environ.get("BOT_OWNER_ID", '6964148334').split()]
 
